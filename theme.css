@@ -80,10 +80,10 @@ body:is(.theme-light,.theme-dark) {
 }
 /* 工作首頁。只在指定的筆記使用雙欄，依實際窗格寬度折行 */
 .markdown-preview-view.dolce-home .callout:is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) {
-  display:flex;flex-wrap:wrap;gap:1rem;background:none;padding:0;overflow:visible
+  display:block;background:none;padding:0;overflow:visible
 }
 .markdown-preview-view.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) > .callout-title {display:none}
-.markdown-preview-view.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) > .callout-content {display:contents}
+.markdown-preview-view.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) > .callout-content {display:flex;flex-wrap:wrap;gap:1rem;overflow:visible}
 .markdown-preview-view.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout {
   flex:1 1 16rem;min-width:0;margin:0;padding:1.1rem 1.3rem;
   background:var(--dolce-wash);--callout-color:54,116,85
@@ -93,7 +93,7 @@ body:is(.theme-light,.theme-dark) {
 }
 .dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout .callout-title {color:var(--dolce-ink)}
 .dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout .callout-content p {margin:.6em 0 0}
-.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout a {color:var(--text-normal);text-decoration-thickness:1px;text-underline-offset:4px}
+.dolce-home :is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout a {color:var(--text-normal)}
 .dolce-home .inline-title {letter-spacing:.025em}
 .bases-view {
   --bases-table-header-background:var(--dolce-leaf);
@@ -254,19 +254,19 @@ body:not(.dolce-quiet) .callout[data-callout="dolce"] :is(.callout-title,.callou
 .markdown-rendered.dolce-home .callout:is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout {box-shadow:inset 0 0 0 1px var(--background-modifier-border)}
 .markdown-rendered.dolce-home .callout:is([data-callout="dolce-shelf"],[data-callout="shelf"]):not(.is-collapsible) .callout:focus-within {outline:2px solid var(--dolce-ink);outline-offset:2px}
 .nav-files-container .nav-folder-title {font-weight:600;color:var(--dolce-ink)}
-.nav-files-container .nav-folder-title-content:not(:has(svg)):before {
+.nav-files-container .nav-folder-title-content:not(.has-icon):before {
  content:"";display:inline-block;width:1em;height:.78em;margin-inline-end:.5em;
- background:currentColor;clip-path:polygon(0 0,39% 0,52% 20%,100% 20%,100% 100%,0 100%);opacity:.8
+ background:linear-gradient(currentColor,currentColor) left top/45% 25% no-repeat,linear-gradient(currentColor,currentColor) left bottom/100% 80% no-repeat;border-radius:2px;opacity:.8
 }
 .nav-files-container .nav-folder-children .nav-folder-children {border-inline-start:1px solid var(--background-modifier-border)}
 .nav-files-container .nav-file-title.is-active {box-shadow:inset 3px 0 var(--dolce-ink)}
 .markdown-rendered .task-list-item[data-task=" "] {color:var(--text-normal)}
-.markdown-rendered .task-list-item[data-task="x" i] {color:var(--text-muted);text-decoration:line-through}
+.markdown-rendered .task-list-item[data-task="x" i] {color:var(--text-muted)}
 .markdown-rendered .task-list-item[data-task=" "] > input[type=checkbox]:not(:checked){border:2px solid var(--dolce-ink)}
 .markdown-rendered .task-list-item:is([data-task="x"],[data-task="X"]) > input[type=checkbox]:checked {background-color:var(--interactive-accent)}
 .markdown-rendered .task-list-item {padding-block:.18em}
 .markdown-rendered .callout[data-callout="dolce"] {overflow-wrap:anywhere}
-.markdown-preview-view .markdown-preview-sizer:has(.callout[data-callout="dolce"]) {container-type:inline-size;container-name:dolce-pane}
+.markdown-preview-view.dolce-home .markdown-preview-sizer, .markdown-preview-view .el-blockquote, .markdown-preview-view .el-div {container-type:inline-size;container-name:dolce-pane}
 @container dolce-pane (max-width:520px) {
 body:not(.dolce-quiet) .callout[data-callout="dolce"] {padding:1.1em 1.2em 5rem;background-size: 13rem 6rem,cover}
 body:not(.dolce-quiet) .callout[data-callout="dolce"] :is(.callout-title,.callout-content){max-width:100%}
@@ -297,7 +297,6 @@ body:is(.theme-light,.theme-dark) {
 .markdown-reading-view .markdown-rendered blockquote:not(.callout) {margin-inline:0}
 .markdown-reading-view .markdown-rendered blockquote > p:only-child {margin-block:.25em}
 .markdown-reading-view .markdown-rendered pre {border:1px solid var(--background-modifier-border);border-radius:12px}
-.markdown-rendered :is(a.internal-link,a.external-link) {text-underline-offset:.18em}
 .markdown-rendered .callout[data-callout="dolce"] .callout-title {line-height:1.3}
 .markdown-rendered .callout[data-callout="dolce"] .callout-title-inner {min-width:0}
 .markdown-rendered .callout[data-callout="dolce"] .callout-content {min-width:0}

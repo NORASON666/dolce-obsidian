@@ -1,3 +1,10 @@
+# 1.0.1
+
+- Simplify folder icons and responsive callout layout.
+- Preserve card wrappers and let Obsidian style completed tasks and link underlines.
+- Add a contribution guide.
+
+
 # 1.0.0
 
 - Five palettes in light and dark modes with optional Style Settings controls.
