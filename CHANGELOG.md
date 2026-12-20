@@ -1,3 +1,8 @@
+# 1.0.2
+
+- Add an optional Portaly link to the Dolce panel in Style Settings.
+- Make the support link easier to find in the README and on GitHub.
+
 # 1.0.1
 
 - Simplify folder icons and responsive callout layout.

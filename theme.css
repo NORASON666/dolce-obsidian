@@ -148,6 +148,11 @@ settings:
     min: 1.4
     max: 2.2
     step: 0.02
+  - id: dolce-support
+    title: Support Dolce · 支持開發
+    type: info-text
+    markdown: true
+    description: "[☕ Buy me a coffee · 請我喝杯咖啡](https://portaly.cc/norason/support)"
 */
 body:is(.theme-light,.theme-dark){--line-height-normal:var(--dolce-leading,1.78)}
 body.dolce-wide:is(.theme-light,.theme-dark){--file-line-width:60rem}

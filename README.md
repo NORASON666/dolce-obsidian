@@ -2,6 +2,8 @@
 
 A quiet reading theme for Obsidian with a small illustrated cabin that changes from sunrise to moonlight. Matcha works out of the box. Four more palettes are available through the optional Style Settings plugin.
 
+**[☕ Buy me a coffee · 請我喝杯咖啡](https://portaly.cc/norason/support)**
+
 ![Field Journal in Matcha light mode](./screenshots/journal-light.png)
 
 ## Try it in a note
